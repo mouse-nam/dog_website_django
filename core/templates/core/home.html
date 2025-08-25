@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Tails - Dog Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    
+<header>
+    {% include 'core/nav.html' %} 
+</header>
+    
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-cover bg-center h-screen flex items-center justify-center text-white" style="background-image: url('https://images.unsplash.com/photo-1583511655826-05700d52f4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')">
+        <div class="bg-black bg-opacity-50 p-8 rounded-lg text-center">
+            <h1 class="text-5xl font-extrabold mb-4">Welcome to Paws & Tails</h1>
+            <p class="text-xl mb-6">Discover the joy of dogs – your loyal companions for life!</p>
+            <a href="#breeds" class="bg-yellow-400 text-blue-900 px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition duration-300">Explore Breeds</a>
+        </div>
+    </section>
+
+     <footer>
+         {% include 'core/footer.html' %} 
+    </footer>
+
+
+</body>
+</html>

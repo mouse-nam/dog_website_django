@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Tails - Dog Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+   <header>
+    {% include 'core/nav.html' %} 
+    </header>
+    
+ 
+    <!-- Breeds Section -->
+    <section id="breeds" class="py-16 bg-gray-100">
+        zsdfgzsdhbfsdjkf
+        {{key}}
+
+        {{breeds}}
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-blue-800 mb-8">Popular Dog Breeds</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1586671267731-da2cf3ce56c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Labrador Retriever" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-blue-800">Labrador Retriever</h3>
+                        <p class="text-gray-600">Friendly, loyal, and great with families.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1591160690555-5debfba289f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="German Shepherd" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-blue-800">German Shepherd</h3>
+                        <p class="text-gray-600">Intelligent, protective, and versatile.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1589941013454-73b30d85c9e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Golden Retriever" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-semibold text-blue-800">Golden Retriever</h3>
+                        <p class="text-gray-600">Affectionate, smart, and perfect for adventures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+         {% include 'core/footer.html' %} 
+    </footer>
+
+
+</body>
+</html>
